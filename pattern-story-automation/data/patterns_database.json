@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "HERRINGBONE",
+    "korean_name": "헤링본",
+    "headline": "로마 군인들이 걸었던 그 길",
+    "origin": "로마 제국",
+    "period": "기원전 1세기",
+    "keywords": ["도로", "물고기 뼈", "베르사유", "내구성"],
+    "story": {
+      "intro": "기원전 1세기, 로마 제국의 도로 건설자들은 고민에 빠졌습니다.\n무거운 전차와 군대가 지나가도 무너지지 않는 길을 만들려면?",
+      "development": "그들은 물고기 뼈에서 영감을 얻었습니다.\n벽돌을 45도 각도로 V자 형태로 깔면,\n압력이 사방으로 분산되어 천 년을 견딘다는 것을 발견했죠.",
+      "impact": "이 패턴은 \"Opus Spicatum(곡식 이삭 방식)\"이라 불렸고,\n2000년이 지난 지금도 베르사유 궁전부터\n뉴욕의 펜트하우스까지 살아숨쉽니다.",
+      "conclusion": "시간이 증명한 아름다움이란, 바로 이런 것이 아닐까요."
+    },
+    "visual_prompt": "herringbone wood floor pattern, elegant parquet, warm oak color, architectural photography, symmetrical, high quality, detailed texture",
+    "application_images": [
+      "versailles herringbone floor elegant palace interior",
+      "modern apartment herringbone wood floor living room minimalist",
+      "cozy cafe herringbone floor close-up warm lighting"
+    ],
+    "hashtags": ["인테리어패턴", "헤링본", "디자인역사", "패턴스토리", "인테리어디자인", "감성인테리어", "로마건축"],
+    "posted": false,
+    "scheduled_date": "2026-01-15"
+  },
+  {
+    "id": 2,
+    "name": "DAMASK",
+    "korean_name": "다마스크",
+    "headline": "실크로드의 마지막 선물",
+    "origin": "다마스쿠스",
+    "period": "8세기",
+    "keywords": ["비단", "왕족", "마리 앙투아네트", "직조"],
+    "story": {
+      "intro": "8세기 시리아의 다마스쿠스.\n비단 직조공들은 중국에서 온 기술과\n페르시아의 문양을 결합해 새로운 직물을 만들었습니다.",
+      "development": "한 장의 천을 짜는 데 6개월이 걸렸지만,\n유럽 왕족들은 자신의 몸무게만큼의 금을 주고 샀습니다.",
+      "impact": "마리 앙투아네트가 단두대에 오르기 전\n마지막으로 입었던 드레스도 다마스크였고,\n나폴레옹은 이 패턴으로 벽을 덮었습니다.",
+      "conclusion": "권력자들이 사라져도, 패턴은 남았습니다."
+    },
+    "visual_prompt": "damask pattern wallpaper, ornate floral baroque style, gold and ivory colors, luxury interior design, elegant Victorian pattern, high detail",
+    "application_images": [
+      "versailles palace damask wallpaper gold ornate baroque",
+      "luxury bedroom damask accent wall modern elegant",
+      "fine dining restaurant damask wallpaper sophisticated ambiance"
+    ],
+    "hashtags": ["다마스크패턴", "인테리어패턴", "디자인역사", "실크로드", "바로크인테리어", "럭셔리인테리어"],
+    "posted": false,
+    "scheduled_date": "2026-01-17"
+  },
+  {
+    "id": 3,
+    "name": "TERRAZZO",
+    "korean_name": "테라조",
+    "headline": "베네치아 노동자들의 반란",
+    "origin": "베네치아",
+    "period": "15세기",
+    "keywords": ["재활용", "석공", "대리석 조각", "반전"],
+    "story": {
+      "intro": "15세기 베네치아, 대리석 궁전을 짓던 노동자들은\n매일 수많은 대리석 조각을 버려야 했습니다.",
+      "development": "\"왜 버려야 하지?\"\n한 석공이 깨진 조각들을 주워\n염소 젖에 섞어 바닥에 깔았습니다.",
+      "impact": "귀족들은 처음엔 비웃었지만,\n100년이 지나도 멀쩡한 바닥을 보고는\n자신들의 궁전에도 시공하기 시작했죠.",
+      "conclusion": "쓸모없다 여겨진 것들로 만든 아름다움.\n지금은 평당 100만원이 넘는 고급 마감재가 되었습니다."
+    },
+    "visual_prompt": "terrazzo floor pattern, colorful marble chips, pastel colors, modern Italian design, speckled texture, high quality architectural photography",
+    "application_images": [
+      "venice square terrazzo floor traditional Italian architecture",
+      "modern kitchen island terrazzo countertop colorful minimalist",
+      "boutique hotel lobby terrazzo floor contemporary design"
+    ],
+    "hashtags": ["테라조", "인테리어패턴", "베네치아", "친환경디자인", "재활용디자인", "모던인테리어"],
+    "posted": false,
+    "scheduled_date": "2026-01-19"
+  },
+  {
+    "id": 4,
+    "name": "TARTAN",
+    "korean_name": "타탄 체크",
+    "headline": "전쟁터에서 런웨이까지",
+    "origin": "스코틀랜드",
+    "period": "18세기",
+    "keywords": ["전쟁", "금지", "반역", "패션"],
+    "story": {
+      "intro": "1746년 스코틀랜드 컬로든 전투.\n영국군에게 패한 스코틀랜드는\n자신들의 전통 의상 '타탄'을 입는 것조차 금지당합니다.",
+      "development": "37년간, 이 패턴은 반역의 상징이었습니다.\n몰래 짜던 직공들이 체포되고, 천은 불태워졌죠.",
+      "impact": "하지만 1822년 조지 4세가 스코틀랜드를 방문하며\n타탄을 입자, 하루아침에 패션 아이콘이 됩니다.",
+      "conclusion": "금지당했던 패턴이 명품 브랜드의 시그니처가 되기까지.\n억압은 오히려 아름다움을 불멸로 만들었습니다."
+    },
+    "visual_prompt": "tartan plaid pattern, red and green Scottish check, classic wool textile, traditional Scottish design, detailed weave pattern",
+    "application_images": [
+      "burberry store tartan pattern fashion luxury brand",
+      "scottish highland interior tartan fabric traditional cozy",
+      "modern living room tartan sofa contemporary British style"
+    ],
+    "hashtags": ["타탄패턴", "스코틀랜드", "체크패턴", "디자인역사", "클래식인테리어", "영국스타일"],
+    "posted": false,
+    "scheduled_date": "2026-01-21"
+  },
+  {
+    "id": 5,
+    "name": "ARABESQUE",
+    "korean_name": "아라베스크",
+    "headline": "신을 그리지 않는 자들의 기도",
+    "origin": "페르시아",
+    "period": "9세기",
+    "keywords": ["이슬람", "기하학", "무한", "금지"],
+    "story": {
+      "intro": "이슬람 율법은 인간이나 동물의 형상을 그리는 것을 금했습니다.\n그렇다면 어떻게 신의 아름다움을 표현할 것인가?",
+      "development": "9세기 페르시아의 예술가들은 답을 찾았습니다.\n끝없이 이어지는 곡선, 영원히 반복되는 기하학.\n시작도 끝도 없는 패턴으로 무한을 그렸습니다.",
+      "impact": "알함브라 궁전의 벽을 보면 알 수 있습니다.\n한 치의 빈틈도 없이 채워진 문양은\n\"신은 완벽하다\"는 메시지를 조용히 속삭입니다.",
+      "conclusion": "금지가 낳은 가장 아름다운 예술입니다."
+    },
+    "visual_prompt": "arabesque pattern Islamic geometric design, intricate curves, turquoise and gold, Alhambra palace style, seamless pattern, detailed ornamental",
+    "application_images": [
+      "alhambra palace arabesque tile wall intricate Islamic architecture",
+      "modern cafe arabesque accent wall contemporary Middle Eastern style",
+      "luxury hotel floor arabesque pattern marble inlay geometric"
+    ],
+    "hashtags": ["아라베스크", "이슬람패턴", "기하학디자인", "알함브라", "오리엔탈인테리어", "문화예술"],
+    "posted": false,
+    "scheduled_date": "2026-01-23"
+  }
+]
