@@ -1,0 +1,24 @@
+# 이미지 처리
+Pillow==10.2.0
+
+# AI 이미지 생성
+diffusers==0.27.0
+transformers==4.37.0
+torch==2.2.0
+accelerate==0.27.0
+
+# AI 텍스트 생성
+openai==1.12.0
+
+# Instagram 자동화
+instagrapi==2.0.0
+
+# 스케줄링
+APScheduler==3.10.4
+
+# 유틸리티
+python-dotenv==1.0.1
+requests==2.31.0
+
+# 이미지 다운로드 및 처리
+beautifulsoup4==4.12.3
